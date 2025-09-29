@@ -1,0 +1,20 @@
+body{
+    background-color: plum;
+    color:darkviolet
+    font-family: "DM Sans", sans-serif;
+}
+
+main{
+    max-width: 600px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+h1 {
+    font-size: 72px;
+    font-weight: 100;
+}
+
+.green {
+    color:pink;
+}
